@@ -1,5 +1,7 @@
 <h1 align="center">zys-ima-categorize（ima 知识库整理）</h1>
 
+> **版本说明（开源版）**：本仓库为**开源版**，采用 MIT 许可，可自由使用、修改与再分发。WorkBuddy 技能市场可能提供能力范围与支持方式不同的**付费版**；两者不承诺同步发布，本仓库内容不构成对付费版功能的承诺。
+
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
   <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-18%2B-green.svg" alt="Node.js 18+"></a>
