@@ -26,7 +26,7 @@
 
 **性质**：minor——开源 / 上架全链改造（四处同步）。
 
-- **脱敏**：OPC智库 / AI学习 / 城市主理人 / 深圳专区 / 内部知识库 ID `[REDACTED]` → 泛化或假示例。
+- **脱敏**：OPC智库 / AI学习 / 城市主理人 / 深圳专区 / 内部知识库 ID（具体值已泛化，不外留）→ 泛化或假示例。
 - 修正 frontmatter 与实际不符的版本号（1.0.0 → 1.2.0）；补 `slug` / `displayName` / `summary` / `license` / `tags`。
 - 修复 `description_en` 半角冒号致 pyyaml 解析失败（v1.0.0 遗留隐患，加单引号）。
 - 修正 `capability-notes` 一处「JSON 交底」表述（应为 CSV）。
