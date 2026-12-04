@@ -20,6 +20,7 @@ category: productivity
 version: 1.3.0
 author: 周永三
 license: MIT
+visibility: open            # 开源许可：公开仓库，MIT 分发
 tags: [知识库整理, ima, 目录体系, 存量迁移]
 ---
 

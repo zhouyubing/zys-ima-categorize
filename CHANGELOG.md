@@ -49,6 +49,7 @@
 - **2026-10-11 深夜**：三个技能（ima-categorize / reskin / skills-publish）统一补齐 `examples_zh` / `examples_en` 各 4 条，以满足开放平台「介绍」「试试这样问我」两处来源要求。
 - **2026-10-13**：README 升至 v1.3.0，新增「使用模式」章节（五种模式按需进入 + 触发词扩展）。
 - **2026-11-25**：README 顶部增「开源版」声明，划清开源版与付费版边界（`f137de0`）。
+- **2026-12-04**：frontmatter 增 `visibility: open`（`license: MIT` 不变）——开源许可 + 公开仓库，改为**显式声明**（此前依赖 `build_versions.py` 的「无字段→按 open」隐式推断）。不升版本号。
 - **2026-12-04**：补建本 CHANGELOG。
 
 ---
