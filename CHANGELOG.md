@@ -50,6 +50,7 @@
 - **2026-10-13**：README 升至 v1.3.0，新增「使用模式」章节（五种模式按需进入 + 触发词扩展）。
 - **2026-11-25**：README 顶部增「开源版」声明，划清开源版与付费版边界（`f137de0`）。
 - **2026-12-04**：frontmatter 增 `visibility: open`（`license: MIT` 不变）——开源许可 + 公开仓库，改为**显式声明**（此前依赖 `build_versions.py` 的「无字段→按 open」隐式推断）。不升版本号。
+- **2026-12-04**：**GitHub 仓库版 `SKILL.md` 与安装态对齐**（长期漂移，补 `visibility` 时发现）——① 补 `agent_created: true`（**T1 必填**，此前缺失，`check_skill.py` 会阻断）；② `description_zh` 补「ima 知识库整理：」前缀（2026-10-15 硬规则）；③ H1 改为 `# ima 知识库整理（ZYS ima Categorize）`（旧版沿用 ID 式标题）。不升版本号（仓库侧同步，产物逻辑未变）。
 - **2026-12-04**：补建本 CHANGELOG。
 
 ---

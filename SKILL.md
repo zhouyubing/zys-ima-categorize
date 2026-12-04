@@ -5,7 +5,7 @@ display_name: ima 知识库整理
 displayName: ima 知识库整理
 display_name_en: IMA Knowledge Base Categorize
 description: 把"已有但杂乱"的知识库整理成有定位、有目录、有 README 体系的结构化知识库，并支持长期按需打理：全流程整理（存量探查 → 与用户拍板定位与内容规划 → 按内容实际标签/主题归纳目录体系 → 建骨架与 README 体系 → 按《操作地图编制规范》编制迁移操作地图（默认精迁，交由 ima copilot 执行）→ 收尾核验与总结）；也支持增量整理（把新入库/未归档内容按现有体系归位）、局部整理、单步执行（只盘点 / 只要方案 / 补 README）与巡检（健康检查）。适用于 ima 知识库（腾讯 ima.copilot）与本地知识库。当用户说「整理知识库」「ima 知识库整理」「知识库规划」「知识库重建目录」「知识库迁移」「知识库盘点」「理一理知识库」「知识库分类体系」「把新文章归档」「按老规矩整理」「知识库巡检」「知识库健康检查」或想对已有知识库做盘点、定位、目录重组、存量迁移、增量归档、定期维护时使用。
-description_zh: 把已有 ima 知识库整理为「定位 + 目录 + README + 迁移」全流程方案；迁移环节产出操作地图，交由 ima copilot 执行。
+description_zh: ima 知识库整理：把已有 ima 知识库整理为「定位 + 目录 + README + 迁移」全流程方案；迁移环节产出操作地图，交由 ima copilot 执行。
 description_en: 'Reorganize an existing IMA (Tencent ima) knowledge base into a structured library: audit content, align on positioning, derive taxonomy from real content, build skeletons & READMEs, and produce a migration map for ima copilot to execute.'
 examples_zh:
   - 帮我把「读书笔记」知识库整理一下
@@ -22,9 +22,10 @@ author: 周永三
 license: MIT
 visibility: open            # 开源许可：公开仓库，MIT 分发
 tags: [知识库整理, ima, 目录体系, 存量迁移]
+agent_created: true
 ---
 
-# zys-ima-categorize（ima 知识库整理）
+# ima 知识库整理（ZYS ima Categorize）
 
 把「已有但杂乱」的知识库整理成**有定位、有目录、有 README 体系**的结构化知识库。
 
